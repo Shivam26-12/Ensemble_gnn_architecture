@@ -1,0 +1,40 @@
+# --- Python / IDE ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+env/
+.env
+.vscode/
+.idea/
+
+# --- Project Specific Data ---
+# We preserve the directory structure but ignore the massive binaries
+data/raw/*
+data/processed/*
+data/graphs/*
+!data/**/.gitkeep
+
+# --- Checkpoints & Models ---
+# Ignore model weights and EMA states to save git space
+checkpoints/*
+!checkpoints/.gitkeep
+*.pt
+*.pth
+*.joblib
+*.json
+*.txt
+
+# --- Logs & Telemetry ---
+logs/*
+!logs/.gitkeep
+outputs/*
+!outputs/.gitkeep
+wandb/
+
+# --- OS / Miscellaneous ---
+.DS_Store
+Thumbs.db
+*.bak
+*.swp
